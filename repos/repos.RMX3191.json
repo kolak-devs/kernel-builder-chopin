@@ -20,8 +20,8 @@
     "withKPM": false,
     "toolchains": [
       {
-        "repo": "https://gitlab.com/mcdofrenchfreis/android-clang-14.0.7.git",
-        "branch": "main",
+        "repo": "https://github.com/EmanuelCN/zyc_clang-14.git",
+        "branch": "master",
         "name": "mylittle-clang",
         "binPath": ["bin"]
       }
@@ -32,7 +32,7 @@
       "CC": "mylittle-clang/bin/clang",
       "externalCommand": {
         "CROSS_COMPILE": "mylittle-clang/bin/aarch64-linux-gnu-",
-        "CROSS_COMPILE_ARM32": "mylittle-clang/bin/arm-linux-gnueabi-",
+        "CROSS_COMPILE_ARM32": "mylittle-clang/bin/arm-linux-gnueabihf-",
         "LD": "mylittle-clang/bin/ld.lld",
         "AR": "mylittle-clang/bin/llvm-ar",
         "NM": "mylittle-clang/bin/llvm-nm",
