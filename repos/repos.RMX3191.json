@@ -20,7 +20,7 @@
     "withKPM": false,
     "toolchains": [
       {
-        "repo": "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86",
+        "repo": "https://gitlab.com/mcdofrenchfreis/android-clang-14.0.7.git",
         "branch": "main",
         "name": "mylittle-clang",
         "binPath": ["bin"]
