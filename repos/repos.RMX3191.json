@@ -20,8 +20,7 @@
     "withKPM": false,
     "toolchains": [
       {
-        "repo": "https://github.com/EmanuelCN/zyc_clang-14.git",
-        "branch": "master",
+        "url": "https://github.com/ZyCromerZ/Clang/releases/download/20.0.0git-20250129-release/Clang-20.0.0git-20250129.tar.gz",
         "name": "mylittle-clang",
         "binPath": ["bin"]
       }
