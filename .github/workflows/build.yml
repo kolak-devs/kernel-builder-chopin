@@ -290,6 +290,7 @@ jobs:
           export KBUILD_BUILD_HOST=${{ env.KERNEL_HOST }}
           export CONFIG_NO_ERROR_ON_MISMATCH=y 
           export CONFIG_DEBUG_SECTION_MISMATCH=y
+          export CONFIG_KALLSYMS_ALL=y
           echo "PATH Variable: $PATH"
           make -j$(nproc --all) O=out ARCH=arm64 ${{ env.args }} \
           V=0 2>&1 SKIP_DTBO_CHECK=true | tee out/build.log
