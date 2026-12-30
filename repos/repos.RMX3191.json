@@ -1,9 +1,9 @@
 [
   {
     "kernelSource": { 
-      "name": "even-kernel-6.6",
+      "name": "even-kernel-419",
       "repo": "https://github.com/Badmaneers/kernel_realme_even-6.6.git",
-      "branch": "even-6.6-nongki",
+      "branch": "rui4-clean",
       "device": "even",
       "defconfig": "even_defconfig",
       "kbuilduser": "ISMASRULL",
@@ -20,7 +20,8 @@
     "withKPM": false,
     "toolchains": [
       {
-        "url": "https://github.com/ZyCromerZ/Clang/releases/download/20.0.0git-20250129-release/Clang-20.0.0git-20250129.tar.gz",
+        "repo": "https://github.com/kdrag0n/proton-clang.git",
+        "branch": "master",
         "name": "mylittle-clang",
         "binPath": ["bin"]
       }
