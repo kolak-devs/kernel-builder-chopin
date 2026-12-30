@@ -20,7 +20,7 @@
     "withKPM": false,
     "toolchains": [
       {
-        "repo": "https://github.com/kdrag0n/proton-clang.git",
+        "repo": "https://github.com/EmanuelCN/zyc_clang-14.git",
         "branch": "master",
         "name": "mylittle-clang",
         "binPath": ["bin"]
