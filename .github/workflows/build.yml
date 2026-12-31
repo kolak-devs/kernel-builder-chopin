@@ -239,8 +239,7 @@ jobs:
             rm -rf "./SukiSU-Ultra"
           fi
           curl -LSs "$KSU_SETUP" | bash -s $KSU_BRANCH
-          cd "$KSU_FOLDER"
-          $KSU_REVERT
+          
       #    git reset --hard 3701d47f
       # - name: 开启lxc和docker配置
       #   working-directory: ${{ env.KERNEL_NAME }}
