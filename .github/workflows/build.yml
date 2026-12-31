@@ -60,6 +60,7 @@ jobs:
       KSU_BRANCH: ${{ matrix.repos.KsuSource.ksubranch }}
       KSU_SETUP: ${{ matrix.repos.KsuSource.ksusetup }}
       KSU_REVERT: ${{ matrix.repos.KsuSource.ksuver }}
+      KSU_FOLDER: ${{ matrix.repos.KsuSource.ksufolder }}
       withKernelSU: ${{ matrix.repos.KsuSource.withKernelSU }}
     steps:
       - name: "⭐ Install prerequisites"
@@ -238,7 +239,7 @@ jobs:
             rm -rf "./SukiSU-Ultra"
           fi
           curl -LSs "$KSU_SETUP" | bash -s $KSU_BRANCH
-          cd KernelSU
+          cd "$KSU_FOLDER"
           $KSU_REVERT
       #    git reset --hard 3701d47f
       # - name: 开启lxc和docker配置
