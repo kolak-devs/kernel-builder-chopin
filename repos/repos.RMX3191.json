@@ -15,7 +15,7 @@
     "ksurepo": "https://github.com/KernelSU-Next/KernelSU-Next.git",
     "ksubranch": "dev",
     "ksusetup": "https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/kernel/setup.sh",
-    "withKernelSU": false
+    "withKernelSU": true
     },
     "withKPM": false,
     "toolchains": [
