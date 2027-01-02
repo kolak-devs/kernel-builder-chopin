@@ -31,6 +31,7 @@
       "ARCH": "arm64",
       "CC": "mylittle-clang/bin/clang",
       "externalCommand": {
+        "CLANG_TRIPLE": "mylittle-clang/bin/aarch64-linux-gnu-",
         "CROSS_COMPILE": "mylittle-clang/bin/aarch64-linux-gnu-",
         "CROSS_COMPILE_ARM32": "mylittle-clang/bin/arm-linux-gnueabihf-"
         "LD": "mylittle-clang/bin/ld.lld",
